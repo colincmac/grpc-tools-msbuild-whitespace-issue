@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package hello.world.v1;
+
+message HelloWorld {
+  string message = 1;
+}
